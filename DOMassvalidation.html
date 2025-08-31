@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc</title>
+</head>
+
+<body>
+    <h2>Registration Form</h2>
+
+    <form id="myForm">
+        <label>Username:</label>
+        <input type="text" id="username" placeholder="Enter Username"><br><br>
+
+        <label>Email:</label>
+        <input type="text" id="email" placeholder="Enter Email"><br><br>
+
+        <label>Password:</label>
+        <input type="password" id="password" placeholder="Enter Password"><br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <script>
+        // Validation Functions
+        function validateUsername(name) {
+            return name.trim().length >= 3;
+        }
+
+        function validateEmail(email) {
+            let pattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+            return pattern.test(email);
+        }
+
+        function validatePassword(password) {
+            return password.length >= 6;
+        }
+
+        // Event Handling
+        document.getElementById("myForm").addEventListener("submit", function(e) {
+            let username = document.getElementById("username").value;
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            if (!validateUsername(username)) {
+                alert("Username must be at least 3 characters long");
+                e.preventDefault();
+                return;
+            }
+
+            if (!validateEmail(email)) {
+                alert("Enter a valid email address");
+                e.preventDefault();
+                return;
+            }
+
+            if (!validatePassword(password)) {
+                alert("Password must be at least 6 characters long");
+                e.preventDefault();
+                return;
+            }
+
+            alert("Form submitted successfully!");
+        });
+    </script>
+</body>
+</html>

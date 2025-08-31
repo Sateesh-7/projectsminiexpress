@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc</title>
+    <style>
+       
+    body {
+      
+      padding: 10px;
+    }
+    input {
+      margin: 10px auto;
+     
+    }
+ 
+    </style>
+
+</head>
+<body>
+    <form>
+        <label id="username">Username:</label>
+        <input type="text" id="username" placeholder="Enter Username">
+    </form>
+
+    </form>
+        <label id="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter Password">
+    </form>
+    
+
+   <button  onclick="alertme()">Login</button>
+
+    <script>
+       function alertme(){
+
+        if (username=="" || password==""){
+            alert("Please fill in all fields.")
+        }
+        else{
+            alert("logining...")
+        }
+    }
+    </script>
+    
+</body>
+</html>

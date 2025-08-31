@@ -1,0 +1,25 @@
+.doit{
+    background-color: black;
+    background-size: cover;
+    width:80vw;
+}
+.card1{
+    color:white;
+    background-color: rgb(10, 108, 244);
+    height: 36px;
+    width: 75vw;
+    text-align: right;
+    font-size: large;
+}
+.card2{
+    color:white;
+    background-color: grey;
+    height: 36px;
+    width:75vw;
+    text-align: left;
+    font-size: large;
+}
+.main-heading{
+    color:white;
+    background-color: rgb(36, 28, 28);
+}

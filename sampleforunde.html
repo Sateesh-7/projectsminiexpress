@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doc</title>
+  
+</head>
+<body>
+
+    <form>
+    
+    
+    <label for="username">Username:</label>
+    <input type="text" id="username" placeholder="Enter Username">
+    </form>
+    
+   </form>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" placeholder="Enter Password">
+   </form>
+    <button type="submit" onclick="alertme()">Login</button>
+  
+
+  <script>
+    function alertme() {
+      const username = document.getElementById("username").value.trim();
+      const password = document.getElementById("password").value.trim();
+
+      if (username === "" || password === "") {
+        alert("Please fill in all fields.");
+        return false; // Prevent form from submitting
+      } else {
+        alert("Logging in...");
+        return true; // Allow form submission (you can handle real login here)
+      }
+    }
+  </script>
+
+</body>
+</html>

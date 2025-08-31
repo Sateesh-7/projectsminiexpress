@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portfolio</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Barla Sateesh Kumar</h1>
+        <nav>
+            <ul>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <!-- About/Profile Section -->
+        <section id="profile">
+            <h2>About Me</h2>
+            <p>Hello! I'm a B.Tech student passionate about AI and Smart Devices.</p>
+            <p>I am currently working on <strong>Smart Adaptive Chargers</strong> and <em>AI-based KrishiBot</em>.</p>
+            <p>Special Symbols: &copy; &lt; &gt; &amp;</p>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <!-- Table -->
+            <table border="1">
+                <caption>Project Overview</caption>
+                <thead>
+                    <tr>
+                        <th>Project</th>
+                        <th>Duration</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>KrishiBot</td>
+                        <td>4 Months</td>
+                        <td>Ongoing</td>
+                    </tr>
+                    <tr>
+                        <td>Smart Charger</td>
+                        <td>3 Months</td>
+                        <td>Prototype Ready</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Media -->
+            <figure>
+                <img src="https://via.placeholder.com/200" alt="Project Preview">
+                <figcaption>Sample Project Image</figcaption>
+            </figure>
+
+            <video width="320" height="240" controls>
+                <source src="project-demo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video><br><br>
+
+            <audio controls>
+                <source src="audio-intro.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <!-- ✅ Certifications Section -->
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <ul>
+                <li>Certified in AI for Everyone – Coursera</li>
+                <li>Internet of Things Specialization – NPTEL</li>
+                <li>Python for Data Science – IBM SkillsBuild</li>
+            </ul>
+        </section>
+
+        <!-- Contact Section with Form -->
+        <section id="contact">
+            <h2>Get in Touch</h2>
+            <form>
+                <fieldset>
+                    <legend>Contact Form</legend>
+
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname" name="fullname"><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email"><br><br>
+
+                    <label>Gender:</label><br>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label><br><br>
+
+                    <label>Skills:</label><br>
+                    <input type="checkbox" id="ai" name="skills" value="AI">
+                    <label for="ai">AI</label>
+                    <input type="checkbox" id="iot" name="skills" value="IoT">
+                    <label for="iot">IoT</label><br><br>
+
+                    <label for="country">Country:</label><br>
+                    <select id="country" name="country">
+                        <option value="india">India</option>
+                        <option value="usa">USA</option>
+                    </select><br><br>
+
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="30"></textarea><br><br>
+
+                    <button type="submit">Send</button>
+                    <button type="reset">Clear</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <!-- Aside -->
+    <aside>
+        <h2>Latest News</h2>
+        <p>Published paper on AI-driven smart agriculture solutions.</p>
+    </aside>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Sateesh Kumar | All Rights Reserved</p>
+        <address>Email: barlasateesh@example.com</address>
+    </footer>
+
+</body>
+
+</html>

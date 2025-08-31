@@ -1,0 +1,196 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <title>Career Path Finder</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background: linear-gradient(to bottom right, #f0f4f8, #dfefff);
+            color: #333;
+            animation: fadeIn 1s ease-in;
+        }@keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    h1 {
+        text-align: center;
+        background-color: #003366;
+        color: white;
+        padding: 20px 0;
+        margin: 0;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        animation: slideDown 1s ease-out;
+    }
+
+    @keyframes slideDown {
+        from { transform: translateY(-50px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+
+    h2, h3 {
+        color: #003366;
+    }
+
+    p {
+        font-size: 1.1em;
+        line-height: 1.6;
+        margin: 20px;
+    }
+
+    form {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 20px;
+        width: 80%;
+        margin: 20px auto;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        animation: fadeIn 1s ease-in;
+    }
+
+    input[type="text"], input[type="email"], textarea, select {
+        width: 95%;
+        padding: 10px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+    }
+
+    input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+        border-color: #0066cc;
+        box-shadow: 0 0 5px rgba(0, 102, 204, 0.5);
+    }
+
+    input[type="checkbox"], input[type="radio"] {
+        margin-right: 8px;
+    }
+
+    button {
+        background-color: #0066cc;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 5px;
+        transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+        background-color: #004c99;
+        transform: scale(1.05);
+    }
+
+    #suggestion {
+        background-color: #f9f9f9;
+        border-left: 6px solid #003366;
+        padding: 15px;
+        margin: 20px;
+        border-radius: 5px;
+        animation: fadeIn 1s ease-in;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+
+    
+
+    a {
+        color: #0066cc;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    .fade-in-up {
+        opacity: 0;
+        transform: translateY(30px);
+        animation: fadeInUp 1s forwards;
+    }
+
+    @keyframes fadeInUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+</head><body>
+    <h1>Career Path Finder</h1><p>
+    Welcome to the Career Path Finder! This tool helps students and freshers find the best tech career path
+    based on their interests. Just select the fields you're curious about, and we'll suggest roles, skills,
+    and free learning resources.
+</p>
+
+<form id="careerForm" class="fade-in-up">
+    <h2>Choose Your Interests:</h2>
+    <input type="checkbox" id="ai" name="field" value="AI"> AI / Machine Learning<br>
+    <input type="checkbox" id="web" name="field" value="Web"> Web Development<br>
+    <input type="checkbox" id="cyber" name="field" value="Cyber"> Cybersecurity<br>
+    <input type="checkbox" id="cloud" name="field" value="Cloud"> Cloud Computing<br>
+    <input type="checkbox" id="data" name="field" value="Data"> Data Science<br><br>
+    <button type="button" onclick="suggestCareer()">Suggest Career</button>
+</form>
+
+<div id="suggestion"></div>
+
+<form class="fade-in-up">
+    <h2>Contact Us</h2>
+    Name:<br>
+    <input type="text" name="name"><br>
+    Email:<br>
+    <input type="email" name="email"><br>
+    Message:<br>
+    <textarea rows="4" cols="40"></textarea><br>
+    <button type="submit">Submit</button>
+    <button type="reset">Clear</button>
+</form>
+
+
+
+<script>
+    function suggestCareer() {
+        let suggestion = document.getElementById("suggestion");
+        suggestion.innerHTML = "";
+
+        let fields = document.querySelectorAll('input[name="field"]:checked');
+
+        if (fields.length === 0) {
+            suggestion.innerHTML = "<b>Please select at least one field.</b>";
+            return;
+        }
+
+        fields.forEach(function (field) {
+            if (field.value === "AI") {
+                suggestion.innerHTML += "<h3>👨‍💼 Role: AI Engineer</h3>"
+                    + "<ul><li>Salary: ₹15 LPA</li><li>Skills: Python, ML, DL</li><li>Learn: <a href='https://www.coursera.org/learn/machine-learning' target='_blank'>ML on Coursera</a></li></ul>";
+            }
+            if (field.value === "Web") {
+                suggestion.innerHTML += "<h3>👨‍💻 Role: Web Developer</h3>"
+                    + "<ul><li>Salary: ₹10 LPA</li><li>Skills: HTML, CSS, JS</li><li>Learn: <a href='https://www.freecodecamp.org' target='_blank'>FreeCodeCamp</a></li></ul>";
+            }
+            if (field.value === "Cyber") {
+                suggestion.innerHTML += "<h3>🛡 Role: Cybersecurity Analyst</h3>"
+                    + "<ul><li>Salary: ₹9 LPA</li><li>Skills: Network, Risk Management</li><li>Learn: <a href='https://www.cybrary.it/' target='_blank'>Cybrary</a></li></ul>";
+            }
+            if (field.value === "Cloud") {
+                suggestion.innerHTML += "<h3>☁ Role: Cloud Architect</h3>"
+                    + "<ul><li>Salary: ₹18 LPA</li><li>Skills: AWS, Docker, CI/CD</li><li>Learn: <a href='https://aws.amazon.com/training/' target='_blank'>AWS Training</a></li></ul>";
+            }
+            if (field.value === "Data") {
+                suggestion.innerHTML += "<h3>📊 Role: Data Scientist</h3>"
+                    + "<ul><li>Salary: ₹14 LPA</li><li>Skills: Python, SQL, Statistics</li><li>Learn: <a href='https://www.kaggle.com/learn' target='_blank'>Kaggle Learn</a></li></ul>";
+            }
+        });
+
+        suggestion.scrollIntoView({ behavior: "smooth" });
+    }
+</script>
+
+</body></html>
